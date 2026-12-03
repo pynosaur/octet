@@ -1,0 +1,5 @@
+name: octet
+version: 0.1.0
+author: @spacemany2k38
+description: Hex dump of any file or stream, byte by byte
+type: cli-tool
